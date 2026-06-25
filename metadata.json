@@ -1,0 +1,6 @@
+{
+  "name": "Mulokozi Transport",
+  "description": "Mfumo mahiri wa kusimamia usafiri (Bus, Flight, Ferry, Cargo), tiketi, malipo na ripoti za mapato wa Mulokozi Transportation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
